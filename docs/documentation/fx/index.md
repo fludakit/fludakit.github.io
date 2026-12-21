@@ -12,7 +12,7 @@ The reference documentation for this module lives in the module repository and i
 
 Declare `io.github.fludakit.fx.cdi.CdiApplication` as the Maven main class. Keep a CDI SE implementation such as Weld SE on the classpath, and keep `META-INF/beans.xml` in the application archive. Name the view in a `@StageReady` observer with `fxWeaver.loadView(...)`. `CdiApplication` starts the container, fires the primary stage, shows the stage once a scene is set, and closes the container in `stop`.
 
-A custom `Application` can replace `CdiApplication`. That class launches JavaFX from `main`, starts the CDI SE container in `init`, fires the primary stage with `StageReady` in `start`, shows the stage when a scene is set, and closes the container in `stop`. The [getting started guide](https://fludakit.github.io/fx/getting-started/) has the lifecycle and a sample class.
+`CdiApplication` remains the recommended Maven main class. A custom `Application` can supply its own entry class. That class launches JavaFX from `main`, starts Weld in `init` with `new Weld()` and `weld.initialize()`, fires the primary stage with `StageReady` in `start`, shows the stage when a scene is set, and calls `weld.shutdown()` in `stop`. The [getting started guide](https://fludakit.github.io/fx/getting-started/) has the lifecycle and a sample class.
 
 ## Quick example
 

@@ -79,7 +79,7 @@ CDI integration for JavaFX views managed by FxWeaver. FXML controllers are CDI b
 
 - `CdiApplication` as the JavaFX main class
 - CDI SE container startup, `@StageReady`, and shutdown
-- A custom `Application` that performs the same lifecycle
+- A custom `Application` that starts and shuts down Weld directly
 - `FxWeaver.loadView` with the controller class
 
 [Get started with FX →](https://fludakit.github.io/fx/getting-started/)
