@@ -92,6 +92,7 @@ plugins:
         'documentation/jms-client/jakarta-ee.md': 'https://fludakit.github.io/jms-client/jakarta-ee/'
         'documentation/jms-client/message-converter.md': 'https://fludakit.github.io/jms-client/message-converter/'
         'documentation/jms-client/destination-resolver.md': 'https://fludakit.github.io/jms-client/destination-resolver/'
+        'documentation/fx/getting-started.md': 'https://fludakit.github.io/fx/getting-started/'
 
 nav:
   - Home: index.md
@@ -104,6 +105,7 @@ nav:
     - Data: documentation/data/index.md
     - JMS Client: documentation/jms-client/index.md
     - Conditional Beans: documentation/conditional-beans/index.md
+    - FX: documentation/fx/index.md
   - Blog:
     - blog/index.md
 
