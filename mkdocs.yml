@@ -93,6 +93,7 @@ plugins:
         'documentation/jms-client/message-converter.md': 'https://fludakit.github.io/jms-client/message-converter/'
         'documentation/jms-client/destination-resolver.md': 'https://fludakit.github.io/jms-client/destination-resolver/'
         'documentation/fx/getting-started.md': 'https://fludakit.github.io/fx/getting-started/'
+        'documentation/fx/fxml-view.md': 'https://fludakit.github.io/fx/fxml-view/'
 
 nav:
   - Home: index.md
