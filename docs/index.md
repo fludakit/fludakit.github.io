@@ -98,7 +98,7 @@ FluDa provides a developer-friendly, fluent programming model for data access th
 -   :material-monitor:{ .lg .middle } **FX**
     { .card-header }
 
-    JavaFX views whose FXML controllers are CDI beans. Declare `CdiApplication`, or a custom `Application` that starts Weld, fires `@StageReady`, shows the stage, and shuts Weld down.
+    JavaFX views whose FXML controllers are CDI beans. Annotate the controller with `@FxmlView` and load it with `loadView`. Declare `CdiApplication`, or a custom `Application` that starts Weld, fires `@StageReady`, shows the stage, and shuts Weld down.
     { .card-body }
 
     → [Getting Started](https://fludakit.github.io/fx/getting-started/){ .card-link } [:octicons-mark-github-16: fx](https://github.com/fludakit/fx){ .card-github }
