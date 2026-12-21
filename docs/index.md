@@ -28,7 +28,7 @@ A lightweight, modular toolkit for data access, messaging, and application infra
 
 ## What is FluDa?
 
-FluDa provides a developer-friendly, fluent programming model for data access that mirrors modern APIs like Spring's `JdbcClient` — without the bulk of a full framework. It is organized into seven standalone pillars:
+FluDa provides a developer-friendly, fluent programming model for data access that mirrors modern APIs like Spring's `JdbcClient` — without the bulk of a full framework. It is organized into eight standalone pillars:
 
 <div class="grid cards" markdown>
 
@@ -95,6 +95,15 @@ FluDa provides a developer-friendly, fluent programming model for data access th
     → [Getting Started](https://fludakit.github.io/conditional-beans/getting-started/){ .card-link } [:octicons-mark-github-16: conditional-beans](https://github.com/fludakit/conditional-beans){ .card-github }
     { .card-footer }
 
+-   :material-monitor:{ .lg .middle } **FX**
+    { .card-header }
+
+    JavaFX views whose FXML controllers are CDI beans. Declare `CdiApplication`, or a custom `Application` that starts the container, fires `@StageReady`, shows the stage, and closes the container.
+    { .card-body }
+
+    → [Getting Started](https://fludakit.github.io/fx/getting-started/){ .card-link } [:octicons-mark-github-16: fx](https://github.com/fludakit/fx){ .card-github }
+    { .card-footer }
+
 </div>
 
 ## Why FluDa?
@@ -126,6 +135,7 @@ FluDa provides a developer-friendly, fluent programming model for data access th
 | **Data** | `core`, `qbn`, `processor` | `1.0.0-SNAPSHOT` (*In development*) | [data](https://fludakit.github.io/data/) | Jakarta Data repositories generated at compile time |
 | **JMS Client** | `core`, `config`, `cdi` | `1.0.0-SNAPSHOT` (*In development*) | [jms-client](https://fludakit.github.io/jms-client/) | Fluent Jakarta Messaging client with CDI wiring |
 | **Conditional Beans** | `api`, `full`, `lite` | `1.0.0-SNAPSHOT` (*In development*) | [conditional-beans](https://fludakit.github.io/conditional-beans/) | Portable CDI extension that enables a bean only when a condition matches |
+| **FX** | `core`, `cdi` | `1.0.0-SNAPSHOT` (*In development*) | [fx](https://fludakit.github.io/fx/) | JavaFX views with CDI controllers |
 
 ## Quick example
 

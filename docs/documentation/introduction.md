@@ -2,7 +2,7 @@
 
 FluDa (**Flu**ent **Da**ta Toolkit for Jakarta EE/CDI) is a lightweight, modular data-access suite designed for standard Jakarta EE and CDI environments. It provides a developer-friendly, fluent programming model that mirrors modern data APIs like Spring's `JdbcClient` — without requiring Spring or introducing bulky dependencies.
 
-FluDa is organized into seven standalone modules. Each module ships its own reference documentation, published from the module repository:
+FluDa is organized into eight standalone modules. Each module ships its own reference documentation, published from the module repository:
 ## JDBC Client
 
 A lightweight, type-safe, fluent query engine built directly over JDBC. The core module has zero framework dependencies — just JDBC and a `DataSource`.
@@ -73,3 +73,13 @@ A portable CDI extension that enables a bean **only when a condition matches the
 - Two runtimes — CDI Full (portable extension) and CDI Lite (build compatible extension)
 
 [Get started with Conditional Beans →](https://fludakit.github.io/conditional-beans/getting-started/)
+## FX
+
+CDI integration for JavaFX views managed by FxWeaver. FXML controllers are CDI beans.
+
+- `CdiApplication` as the JavaFX main class
+- CDI SE container startup, `@StageReady`, and shutdown
+- A custom `Application` that performs the same lifecycle
+- `FxWeaver.loadView` with the controller class
+
+[Get started with FX →](https://fludakit.github.io/fx/getting-started/)
